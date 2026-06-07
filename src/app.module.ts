@@ -24,8 +24,7 @@ import { ProductoModule } from './producto/producto.module';
         password: config.get('DB_PASSWORD'),
         database: config.get('DB_NAME'),
         autoLoadEntities: true,
-        synchronize: false,
-
+        synchronize: true
       }),
       inject: [ConfigService]
     }),
